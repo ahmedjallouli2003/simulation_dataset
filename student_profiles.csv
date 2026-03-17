@@ -1,0 +1,1001 @@
+student_id,faculty,department,year,gender,age,bac_score
+S0001,Law,Private Law,2,Male,18,11.9
+S0002,Economics,Accounting,1,Female,18,11.0
+S0003,Engineering,Civil,1,Male,18,10.2
+S0004,Medicine,Dentistry,2,Female,20,13.0
+S0005,Economics,Management,2,Female,19,14.8
+S0006,Economics,Accounting,2,Female,18,12.4
+S0007,Law,Private Law,3,Male,21,11.5
+S0008,Sciences,Biology,1,Female,20,13.8
+S0009,Medicine,General Medicine,1,Female,18,17.4
+S0010,Law,Public Law,2,Male,18,15.2
+S0011,Economics,Management,4,Male,20,16.5
+S0012,Engineering,Civil,3,Male,19,13.1
+S0013,Engineering,Mechanical,3,Female,20,13.0
+S0014,Sciences,Physics,3,Female,20,16.7
+S0015,Medicine,General Medicine,4,Male,21,16.6
+S0016,Medicine,General Medicine,2,Male,19,18.3
+S0017,Economics,Accounting,1,Male,18,13.7
+S0018,Economics,Management,2,Male,19,16.1
+S0019,Engineering,Civil,1,Female,18,10.8
+S0020,Medicine,Dentistry,3,Female,20,11.7
+S0021,Sciences,Physics,2,Male,20,14.3
+S0022,Sciences,Chemistry,2,Male,19,13.7
+S0023,Engineering,Mechanical,3,Female,20,12.5
+S0024,Engineering,Mechanical,1,Female,18,13.1
+S0025,Economics,Accounting,4,Male,22,12.9
+S0026,Economics,Accounting,1,Male,18,13.2
+S0027,Sciences,Chemistry,3,Male,21,12.7
+S0028,Sciences,Mathematics,4,Male,22,17.7
+S0029,Law,Public Law,4,Female,22,17.3
+S0030,Engineering,Electrical,1,Male,18,15.9
+S0031,Law,Public Law,2,Male,19,15.2
+S0032,Economics,Accounting,2,Female,19,13.4
+S0033,Medicine,Dentistry,3,Male,20,12.8
+S0034,Law,Private Law,4,Male,21,13.1
+S0035,Sciences,Chemistry,3,Female,21,12.7
+S0036,Sciences,Biology,3,Female,19,13.1
+S0037,Law,Private Law,2,Male,19,11.4
+S0038,Medicine,Dentistry,1,Male,18,11.5
+S0039,Sciences,Physics,2,Female,18,15.9
+S0040,Sciences,Physics,2,Female,19,14.7
+S0041,Medicine,Dentistry,4,Female,22,12.5
+S0042,Engineering,Software,1,Male,18,15.2
+S0043,Law,Private Law,1,Female,18,11.2
+S0044,Medicine,General Medicine,3,Male,20,17.0
+S0045,Sciences,Mathematics,3,Male,20,15.0
+S0046,Medicine,Dentistry,3,Male,19,13.3
+S0047,Medicine,General Medicine,2,Male,19,16.6
+S0048,Economics,Accounting,3,Female,21,13.3
+S0049,Law,Private Law,1,Male,18,13.5
+S0050,Law,Public Law,2,Female,21,16.3
+S0051,Economics,Accounting,4,Male,22,13.1
+S0052,Medicine,General Medicine,2,Male,19,16.7
+S0053,Engineering,Civil,1,Female,18,12.8
+S0054,Engineering,Mechanical,1,Female,18,8.3
+S0055,Sciences,Biology,2,Female,18,9.6
+S0056,Sciences,Biology,2,Female,19,12.4
+S0057,Law,Private Law,2,Male,19,9.6
+S0058,Economics,Accounting,1,Male,19,12.6
+S0059,Sciences,Mathematics,1,Male,18,15.5
+S0060,Sciences,Mathematics,2,Male,19,17.8
+S0061,Law,Private Law,1,Male,19,13.4
+S0062,Medicine,Dentistry,1,Female,19,12.4
+S0063,Economics,Finance,4,Female,20,14.8
+S0064,Law,Private Law,2,Female,19,13.7
+S0065,Medicine,Dentistry,1,Male,18,10.9
+S0066,Law,Private Law,3,Female,20,10.4
+S0067,Engineering,Mechanical,2,Female,18,11.4
+S0068,Medicine,General Medicine,2,Male,19,17.5
+S0069,Engineering,Software,2,Male,19,14.2
+S0070,Engineering,Electrical,3,Female,20,14.9
+S0071,Sciences,Physics,3,Female,20,14.6
+S0072,Sciences,Mathematics,1,Male,19,14.6
+S0073,Medicine,Dentistry,1,Male,18,12.2
+S0074,Law,Private Law,1,Male,18,10.3
+S0075,Engineering,Civil,2,Female,19,13.6
+S0076,Engineering,Mechanical,3,Male,20,11.3
+S0077,Economics,Accounting,3,Female,20,13.5
+S0078,Sciences,Mathematics,2,Female,18,14.9
+S0079,Medicine,Dentistry,4,Female,20,12.8
+S0080,Sciences,Biology,2,Male,21,11.4
+S0081,Economics,Accounting,2,Female,20,8.9
+S0082,Law,Public Law,2,Male,20,14.7
+S0083,Sciences,Biology,3,Male,19,12.9
+S0084,Law,Public Law,3,Male,20,14.1
+S0085,Law,Private Law,2,Female,20,12.8
+S0086,Medicine,Dentistry,2,Female,20,13.7
+S0087,Sciences,Mathematics,2,Female,18,17.1
+S0088,Economics,Accounting,1,Male,18,11.5
+S0089,Sciences,Biology,2,Female,19,12.2
+S0090,Economics,Finance,1,Male,18,14.6
+S0091,Engineering,Electrical,1,Female,18,15.9
+S0092,Economics,Management,1,Male,18,15.1
+S0093,Economics,Management,2,Female,19,14.9
+S0094,Engineering,Mechanical,2,Female,19,12.3
+S0095,Sciences,Physics,2,Female,18,15.1
+S0096,Economics,Accounting,4,Male,23,10.8
+S0097,Sciences,Biology,1,Male,19,10.6
+S0098,Engineering,Civil,2,Male,18,12.6
+S0099,Law,Public Law,2,Male,18,14.6
+S0100,Law,Public Law,3,Male,19,16.7
+S0101,Law,Private Law,2,Female,19,12.5
+S0102,Law,Public Law,3,Female,19,15.1
+S0103,Law,Public Law,2,Female,19,18.4
+S0104,Medicine,Dentistry,3,Female,20,13.4
+S0105,Sciences,Physics,3,Male,21,14.8
+S0106,Sciences,Biology,2,Male,19,12.5
+S0107,Law,Private Law,3,Female,20,11.9
+S0108,Engineering,Electrical,4,Male,21,17.7
+S0109,Engineering,Electrical,2,Female,19,15.1
+S0110,Engineering,Software,2,Male,21,18.0
+S0111,Economics,Management,2,Male,18,18.2
+S0112,Sciences,Physics,3,Female,20,17.6
+S0113,Law,Public Law,3,Female,20,18.5
+S0114,Medicine,Pharmacy,4,Female,21,16.3
+S0115,Sciences,Physics,1,Female,18,14.9
+S0116,Economics,Finance,1,Female,18,15.0
+S0117,Engineering,Mechanical,4,Female,22,12.2
+S0118,Economics,Management,2,Female,20,17.9
+S0119,Medicine,Pharmacy,2,Male,20,15.5
+S0120,Engineering,Civil,3,Female,19,12.5
+S0121,Medicine,General Medicine,3,Male,21,15.6
+S0122,Engineering,Electrical,1,Female,19,14.6
+S0123,Medicine,Dentistry,3,Male,20,12.7
+S0124,Economics,Accounting,1,Female,19,12.5
+S0125,Sciences,Chemistry,1,Male,18,10.7
+S0126,Economics,Accounting,3,Female,20,13.1
+S0127,Law,Private Law,1,Male,18,10.5
+S0128,Law,Private Law,3,Female,20,13.6
+S0129,Economics,Management,1,Male,18,15.6
+S0130,Medicine,Pharmacy,4,Male,20,15.6
+S0131,Medicine,Dentistry,2,Female,19,13.1
+S0132,Economics,Finance,2,Female,20,15.0
+S0133,Engineering,Civil,1,Male,18,11.4
+S0134,Economics,Management,1,Female,18,18.0
+S0135,Engineering,Electrical,2,Female,19,15.4
+S0136,Law,Private Law,3,Male,21,12.0
+S0137,Engineering,Software,3,Male,20,15.6
+S0138,Law,Public Law,1,Male,18,14.1
+S0139,Medicine,General Medicine,2,Female,19,14.7
+S0140,Engineering,Mechanical,3,Male,19,13.5
+S0141,Sciences,Physics,2,Female,19,14.9
+S0142,Engineering,Civil,1,Male,19,12.2
+S0143,Sciences,Biology,4,Male,21,11.8
+S0144,Sciences,Biology,3,Female,21,12.5
+S0145,Economics,Management,4,Female,19,15.8
+S0146,Law,Public Law,4,Female,21,16.4
+S0147,Law,Public Law,2,Male,20,14.9
+S0148,Law,Public Law,3,Male,21,15.4
+S0149,Sciences,Mathematics,4,Female,20,17.8
+S0150,Economics,Accounting,2,Male,19,12.0
+S0151,Sciences,Physics,2,Male,19,14.0
+S0152,Engineering,Mechanical,1,Female,18,11.4
+S0153,Economics,Management,4,Female,21,15.7
+S0154,Law,Private Law,4,Female,21,11.8
+S0155,Sciences,Mathematics,2,Female,19,17.4
+S0156,Economics,Accounting,3,Female,20,12.8
+S0157,Engineering,Mechanical,4,Female,21,12.6
+S0158,Medicine,Dentistry,3,Male,21,10.6
+S0159,Sciences,Mathematics,1,Male,18,14.4
+S0160,Law,Public Law,3,Male,20,17.2
+S0161,Sciences,Biology,2,Male,19,10.9
+S0162,Engineering,Civil,2,Female,19,9.7
+S0163,Medicine,Dentistry,3,Male,21,11.5
+S0164,Medicine,Dentistry,1,Male,18,12.7
+S0165,Medicine,General Medicine,1,Male,19,15.8
+S0166,Law,Public Law,3,Female,20,14.8
+S0167,Sciences,Physics,4,Male,22,14.4
+S0168,Engineering,Civil,1,Male,18,10.7
+S0169,Medicine,Dentistry,3,Female,18,13.9
+S0170,Engineering,Civil,2,Female,19,13.6
+S0171,Economics,Accounting,3,Female,21,13.8
+S0172,Economics,Accounting,3,Female,19,12.5
+S0173,Economics,Finance,1,Male,18,14.3
+S0174,Medicine,General Medicine,1,Male,19,16.9
+S0175,Economics,Accounting,3,Female,20,13.5
+S0176,Economics,Finance,1,Female,20,14.1
+S0177,Economics,Accounting,4,Male,21,12.5
+S0178,Medicine,Dentistry,1,Male,18,13.0
+S0179,Sciences,Mathematics,3,Male,20,18.2
+S0180,Sciences,Biology,4,Male,22,12.1
+S0181,Economics,Accounting,3,Male,19,11.6
+S0182,Economics,Accounting,4,Female,21,8.7
+S0183,Economics,Accounting,4,Female,21,13.7
+S0184,Economics,Accounting,1,Male,18,13.3
+S0185,Law,Public Law,4,Female,20,16.7
+S0186,Sciences,Chemistry,2,Female,19,13.8
+S0187,Engineering,Electrical,4,Male,21,15.9
+S0188,Sciences,Biology,2,Male,18,13.1
+S0189,Medicine,Pharmacy,3,Female,18,17.6
+S0190,Sciences,Biology,4,Male,21,12.1
+S0191,Sciences,Mathematics,2,Male,18,18.3
+S0192,Economics,Finance,4,Male,21,16.5
+S0193,Medicine,Dentistry,2,Female,19,13.0
+S0194,Sciences,Biology,2,Male,19,11.2
+S0195,Engineering,Electrical,1,Female,19,14.0
+S0196,Economics,Management,3,Male,20,14.3
+S0197,Economics,Accounting,4,Male,22,11.6
+S0198,Law,Private Law,1,Female,19,12.8
+S0199,Engineering,Civil,3,Male,20,10.4
+S0200,Engineering,Civil,2,Male,22,11.3
+S0201,Sciences,Biology,2,Female,20,12.6
+S0202,Sciences,Biology,1,Male,18,12.9
+S0203,Sciences,Biology,3,Male,20,9.2
+S0204,Engineering,Civil,2,Female,18,13.3
+S0205,Law,Public Law,1,Female,18,17.3
+S0206,Law,Public Law,4,Female,20,15.6
+S0207,Medicine,Dentistry,2,Female,20,13.7
+S0208,Engineering,Software,1,Male,19,16.7
+S0209,Medicine,Dentistry,3,Female,21,12.7
+S0210,Engineering,Software,3,Female,20,17.7
+S0211,Sciences,Biology,2,Male,19,12.0
+S0212,Engineering,Electrical,1,Male,18,15.6
+S0213,Law,Public Law,4,Male,19,17.2
+S0214,Economics,Management,3,Male,20,17.6
+S0215,Medicine,Dentistry,3,Male,21,11.1
+S0216,Economics,Accounting,2,Female,19,13.4
+S0217,Sciences,Biology,1,Female,18,13.2
+S0218,Law,Private Law,3,Male,19,13.6
+S0219,Medicine,General Medicine,4,Male,20,16.0
+S0220,Economics,Accounting,2,Male,19,10.3
+S0221,Engineering,Software,3,Female,19,16.2
+S0222,Medicine,Dentistry,2,Male,18,9.3
+S0223,Engineering,Electrical,3,Male,20,17.5
+S0224,Engineering,Mechanical,2,Male,20,12.4
+S0225,Economics,Finance,2,Female,19,17.2
+S0226,Economics,Accounting,3,Male,19,13.7
+S0227,Engineering,Mechanical,3,Female,18,13.1
+S0228,Economics,Management,1,Female,19,14.7
+S0229,Engineering,Software,3,Male,19,17.5
+S0230,Medicine,Pharmacy,4,Female,21,14.8
+S0231,Sciences,Chemistry,1,Female,18,13.8
+S0232,Economics,Finance,3,Male,20,17.7
+S0233,Sciences,Chemistry,1,Male,18,12.8
+S0234,Engineering,Mechanical,4,Female,21,13.4
+S0235,Medicine,Dentistry,3,Female,21,10.3
+S0236,Engineering,Mechanical,2,Female,20,8.4
+S0237,Medicine,Dentistry,3,Female,20,13.4
+S0238,Law,Public Law,3,Male,20,17.5
+S0239,Medicine,General Medicine,1,Male,19,14.4
+S0240,Sciences,Mathematics,2,Female,18,15.5
+S0241,Economics,Accounting,3,Male,20,13.9
+S0242,Sciences,Mathematics,3,Male,18,15.1
+S0243,Medicine,Pharmacy,4,Female,21,15.0
+S0244,Law,Public Law,1,Male,18,17.5
+S0245,Sciences,Biology,3,Male,21,11.5
+S0246,Law,Private Law,4,Female,21,13.7
+S0247,Economics,Accounting,1,Female,18,12.9
+S0248,Medicine,Dentistry,1,Female,18,12.8
+S0249,Law,Public Law,2,Female,19,14.6
+S0250,Medicine,General Medicine,4,Male,20,14.4
+S0251,Medicine,Dentistry,1,Male,19,12.5
+S0252,Medicine,Pharmacy,2,Female,19,16.5
+S0253,Economics,Finance,4,Male,22,17.5
+S0254,Law,Public Law,1,Male,19,16.5
+S0255,Economics,Accounting,1,Male,18,12.1
+S0256,Law,Private Law,2,Female,18,13.6
+S0257,Sciences,Biology,4,Female,21,12.1
+S0258,Medicine,General Medicine,1,Male,18,17.4
+S0259,Economics,Finance,2,Male,18,16.3
+S0260,Medicine,Pharmacy,3,Male,21,16.7
+S0261,Law,Private Law,4,Female,20,11.8
+S0262,Engineering,Mechanical,1,Male,18,13.8
+S0263,Engineering,Mechanical,3,Male,19,13.4
+S0264,Sciences,Biology,1,Male,19,11.8
+S0265,Sciences,Mathematics,3,Male,21,17.3
+S0266,Law,Public Law,2,Female,19,16.8
+S0267,Sciences,Physics,2,Female,20,17.9
+S0268,Economics,Accounting,3,Female,20,13.3
+S0269,Economics,Management,2,Male,20,14.6
+S0270,Economics,Accounting,3,Female,20,13.2
+S0271,Medicine,Dentistry,1,Female,18,13.8
+S0272,Law,Private Law,2,Female,19,11.1
+S0273,Economics,Finance,3,Male,20,16.9
+S0274,Economics,Finance,2,Male,20,15.1
+S0275,Economics,Accounting,1,Male,18,13.1
+S0276,Medicine,Dentistry,3,Female,19,12.2
+S0277,Medicine,Dentistry,1,Female,18,12.4
+S0278,Law,Private Law,3,Male,21,13.8
+S0279,Engineering,Software,1,Male,18,14.2
+S0280,Sciences,Physics,1,Male,18,18.1
+S0281,Economics,Finance,3,Female,20,15.1
+S0282,Sciences,Mathematics,3,Male,19,16.1
+S0283,Sciences,Chemistry,2,Female,18,11.4
+S0284,Engineering,Civil,4,Male,22,13.1
+S0285,Medicine,Dentistry,3,Male,19,10.4
+S0286,Engineering,Civil,3,Female,20,13.0
+S0287,Law,Private Law,2,Male,19,11.5
+S0288,Medicine,Dentistry,2,Male,19,13.5
+S0289,Sciences,Chemistry,1,Female,19,12.0
+S0290,Engineering,Electrical,3,Female,19,16.5
+S0291,Engineering,Software,2,Male,20,18.0
+S0292,Sciences,Physics,3,Female,20,15.8
+S0293,Medicine,Dentistry,4,Female,22,10.5
+S0294,Medicine,Dentistry,1,Female,18,13.7
+S0295,Engineering,Software,4,Male,21,14.4
+S0296,Engineering,Mechanical,4,Male,20,11.5
+S0297,Sciences,Mathematics,1,Female,18,15.9
+S0298,Sciences,Physics,2,Female,19,18.0
+S0299,Law,Private Law,2,Male,19,13.8
+S0300,Law,Private Law,2,Male,18,11.9
+S0301,Medicine,Dentistry,1,Male,18,10.7
+S0302,Law,Public Law,2,Female,18,15.7
+S0303,Engineering,Civil,2,Female,20,12.8
+S0304,Sciences,Physics,3,Female,20,16.1
+S0305,Economics,Management,2,Female,18,14.4
+S0306,Engineering,Electrical,4,Male,20,15.7
+S0307,Engineering,Civil,2,Male,19,13.0
+S0308,Economics,Accounting,1,Male,18,10.9
+S0309,Law,Public Law,1,Male,19,19.1
+S0310,Medicine,Dentistry,2,Male,20,8.0
+S0311,Economics,Accounting,3,Male,19,13.0
+S0312,Law,Private Law,2,Female,20,13.1
+S0313,Sciences,Biology,3,Female,19,12.2
+S0314,Law,Private Law,2,Male,19,13.3
+S0315,Law,Private Law,4,Female,20,13.5
+S0316,Law,Public Law,3,Female,21,14.6
+S0317,Sciences,Mathematics,4,Male,21,15.5
+S0318,Medicine,Dentistry,1,Female,20,11.8
+S0319,Sciences,Biology,3,Female,19,13.0
+S0320,Sciences,Mathematics,3,Male,21,14.7
+S0321,Sciences,Mathematics,3,Female,20,15.3
+S0322,Law,Public Law,1,Male,19,18.2
+S0323,Sciences,Biology,3,Male,20,9.7
+S0324,Economics,Accounting,1,Male,19,11.2
+S0325,Engineering,Software,4,Female,21,17.6
+S0326,Medicine,General Medicine,3,Female,20,15.3
+S0327,Sciences,Biology,1,Male,19,12.8
+S0328,Economics,Accounting,1,Female,18,13.4
+S0329,Medicine,Dentistry,3,Female,21,13.0
+S0330,Medicine,Dentistry,2,Male,19,13.3
+S0331,Medicine,Dentistry,2,Male,19,13.2
+S0332,Law,Public Law,3,Male,20,15.1
+S0333,Law,Private Law,3,Female,20,10.5
+S0334,Medicine,Pharmacy,2,Female,20,17.0
+S0335,Law,Private Law,3,Female,19,13.6
+S0336,Economics,Finance,3,Female,21,14.5
+S0337,Economics,Accounting,3,Female,19,9.1
+S0338,Medicine,Dentistry,1,Male,19,11.3
+S0339,Medicine,General Medicine,2,Male,19,17.0
+S0340,Medicine,Dentistry,3,Female,20,11.7
+S0341,Sciences,Biology,3,Male,19,12.5
+S0342,Economics,Accounting,1,Male,19,13.9
+S0343,Medicine,Pharmacy,4,Male,22,14.8
+S0344,Economics,Management,1,Male,18,15.8
+S0345,Law,Public Law,2,Male,19,14.3
+S0346,Law,Public Law,2,Female,21,14.3
+S0347,Sciences,Chemistry,3,Female,20,9.2
+S0348,Medicine,Pharmacy,1,Male,18,17.7
+S0349,Sciences,Mathematics,3,Female,20,15.5
+S0350,Sciences,Physics,1,Male,18,16.5
+S0351,Law,Private Law,1,Female,18,11.3
+S0352,Economics,Accounting,1,Female,19,13.2
+S0353,Law,Public Law,3,Female,21,17.4
+S0354,Engineering,Mechanical,3,Female,19,13.0
+S0355,Law,Public Law,2,Female,19,14.0
+S0356,Engineering,Mechanical,1,Female,18,13.7
+S0357,Law,Public Law,3,Female,20,15.1
+S0358,Sciences,Chemistry,1,Male,20,11.7
+S0359,Engineering,Civil,2,Male,20,12.6
+S0360,Medicine,Dentistry,1,Male,18,12.7
+S0361,Engineering,Software,1,Male,18,15.2
+S0362,Medicine,Pharmacy,3,Male,21,15.6
+S0363,Economics,Accounting,2,Female,18,11.3
+S0364,Law,Public Law,1,Female,19,14.7
+S0365,Medicine,Dentistry,3,Female,20,11.9
+S0366,Sciences,Physics,2,Male,19,14.9
+S0367,Law,Public Law,2,Male,18,16.7
+S0368,Law,Public Law,4,Male,22,14.8
+S0369,Medicine,Dentistry,2,Female,19,12.5
+S0370,Sciences,Mathematics,3,Female,19,18.3
+S0371,Sciences,Biology,4,Male,21,13.7
+S0372,Engineering,Civil,3,Female,19,13.6
+S0373,Economics,Management,3,Male,20,15.4
+S0374,Engineering,Civil,3,Male,22,12.7
+S0375,Economics,Accounting,4,Male,21,12.9
+S0376,Medicine,Dentistry,1,Male,18,9.2
+S0377,Law,Private Law,2,Female,19,13.9
+S0378,Sciences,Chemistry,3,Female,21,13.9
+S0379,Medicine,Pharmacy,4,Male,22,18.6
+S0380,Law,Public Law,2,Male,19,16.7
+S0381,Economics,Finance,1,Male,18,14.6
+S0382,Sciences,Mathematics,4,Male,20,14.4
+S0383,Sciences,Mathematics,4,Female,20,18.3
+S0384,Engineering,Mechanical,1,Male,18,13.6
+S0385,Engineering,Electrical,4,Female,21,14.0
+S0386,Medicine,Pharmacy,1,Female,18,16.3
+S0387,Economics,Accounting,2,Male,19,11.6
+S0388,Law,Private Law,1,Male,19,9.7
+S0389,Engineering,Software,4,Male,21,15.8
+S0390,Law,Public Law,1,Female,18,15.8
+S0391,Economics,Accounting,2,Female,19,13.8
+S0392,Engineering,Electrical,1,Male,18,14.0
+S0393,Medicine,Pharmacy,1,Male,19,14.7
+S0394,Law,Public Law,1,Male,18,17.5
+S0395,Sciences,Chemistry,1,Male,18,13.4
+S0396,Law,Private Law,4,Female,21,13.4
+S0397,Engineering,Electrical,2,Male,18,15.0
+S0398,Medicine,General Medicine,2,Male,19,16.0
+S0399,Law,Private Law,4,Female,20,12.6
+S0400,Engineering,Electrical,1,Female,18,16.0
+S0401,Engineering,Mechanical,4,Female,20,12.8
+S0402,Medicine,Pharmacy,2,Female,20,16.4
+S0403,Economics,Accounting,3,Male,21,13.0
+S0404,Law,Private Law,2,Female,19,10.6
+S0405,Engineering,Civil,3,Male,20,11.5
+S0406,Economics,Accounting,3,Male,21,12.1
+S0407,Law,Public Law,2,Female,19,18.0
+S0408,Medicine,Dentistry,4,Female,21,13.8
+S0409,Law,Private Law,1,Female,18,13.2
+S0410,Engineering,Mechanical,2,Male,20,13.2
+S0411,Engineering,Software,4,Female,21,14.2
+S0412,Sciences,Mathematics,3,Female,20,17.7
+S0413,Law,Public Law,3,Female,20,17.1
+S0414,Economics,Accounting,3,Male,19,12.5
+S0415,Economics,Finance,4,Female,20,15.4
+S0416,Engineering,Mechanical,3,Male,20,11.7
+S0417,Medicine,Dentistry,3,Male,20,9.9
+S0418,Sciences,Physics,2,Male,19,15.4
+S0419,Law,Public Law,4,Male,21,14.4
+S0420,Law,Public Law,4,Female,21,15.5
+S0421,Sciences,Mathematics,1,Female,19,15.0
+S0422,Medicine,Dentistry,2,Female,21,9.0
+S0423,Engineering,Electrical,4,Female,21,15.6
+S0424,Sciences,Chemistry,2,Female,20,13.4
+S0425,Economics,Accounting,2,Male,21,13.8
+S0426,Law,Public Law,4,Male,21,19.4
+S0427,Medicine,Dentistry,1,Male,18,12.7
+S0428,Engineering,Civil,2,Male,19,13.9
+S0429,Engineering,Mechanical,3,Male,19,10.0
+S0430,Sciences,Chemistry,3,Female,20,12.2
+S0431,Economics,Management,4,Female,22,15.8
+S0432,Law,Public Law,2,Female,19,14.0
+S0433,Sciences,Biology,3,Male,21,11.8
+S0434,Medicine,Pharmacy,3,Female,20,14.4
+S0435,Law,Public Law,1,Male,18,15.4
+S0436,Sciences,Biology,3,Male,19,11.7
+S0437,Economics,Management,2,Male,20,16.1
+S0438,Engineering,Civil,3,Female,21,12.8
+S0439,Medicine,General Medicine,2,Female,18,16.6
+S0440,Engineering,Civil,1,Female,19,13.9
+S0441,Engineering,Electrical,2,Female,18,14.8
+S0442,Medicine,Dentistry,1,Male,18,11.3
+S0443,Economics,Management,2,Female,19,15.8
+S0444,Law,Private Law,1,Male,18,10.8
+S0445,Engineering,Civil,3,Male,19,11.6
+S0446,Economics,Accounting,2,Male,18,12.0
+S0447,Engineering,Mechanical,2,Male,20,13.4
+S0448,Sciences,Biology,1,Female,18,12.2
+S0449,Law,Private Law,3,Male,21,10.0
+S0450,Sciences,Chemistry,2,Male,20,11.6
+S0451,Medicine,Dentistry,3,Female,19,10.1
+S0452,Medicine,General Medicine,1,Male,19,16.0
+S0453,Sciences,Chemistry,2,Female,20,13.1
+S0454,Law,Private Law,1,Female,18,13.4
+S0455,Economics,Management,3,Male,21,15.6
+S0456,Law,Private Law,1,Female,19,12.2
+S0457,Law,Public Law,2,Female,20,18.0
+S0458,Law,Public Law,4,Female,21,14.3
+S0459,Sciences,Mathematics,3,Male,20,14.8
+S0460,Law,Private Law,4,Female,21,13.0
+S0461,Medicine,Dentistry,3,Female,19,13.1
+S0462,Law,Private Law,2,Female,19,13.2
+S0463,Law,Public Law,3,Male,21,14.7
+S0464,Medicine,General Medicine,4,Female,21,16.7
+S0465,Medicine,Dentistry,2,Male,19,13.3
+S0466,Medicine,General Medicine,3,Female,20,14.2
+S0467,Medicine,Dentistry,1,Female,18,13.7
+S0468,Medicine,Dentistry,4,Male,20,13.8
+S0469,Medicine,Pharmacy,3,Female,20,14.2
+S0470,Economics,Accounting,2,Male,18,11.4
+S0471,Law,Private Law,3,Male,19,12.5
+S0472,Law,Private Law,1,Male,18,9.3
+S0473,Economics,Finance,3,Male,20,15.7
+S0474,Law,Public Law,2,Female,20,14.5
+S0475,Engineering,Civil,1,Male,18,13.8
+S0476,Medicine,Pharmacy,2,Female,19,16.5
+S0477,Economics,Management,1,Female,19,18.5
+S0478,Engineering,Electrical,2,Female,19,17.2
+S0479,Sciences,Biology,1,Female,19,12.1
+S0480,Law,Private Law,3,Female,20,10.9
+S0481,Sciences,Chemistry,2,Male,20,11.4
+S0482,Law,Private Law,2,Female,20,13.3
+S0483,Sciences,Chemistry,4,Male,22,13.0
+S0484,Economics,Accounting,3,Female,20,13.8
+S0485,Sciences,Chemistry,2,Female,19,13.0
+S0486,Law,Private Law,4,Male,21,12.7
+S0487,Engineering,Mechanical,2,Male,19,13.9
+S0488,Engineering,Mechanical,2,Male,19,13.1
+S0489,Economics,Accounting,2,Female,18,12.0
+S0490,Economics,Accounting,1,Male,18,12.6
+S0491,Law,Public Law,1,Female,18,18.1
+S0492,Law,Private Law,2,Male,19,13.4
+S0493,Law,Private Law,1,Male,18,10.8
+S0494,Economics,Accounting,2,Female,18,12.9
+S0495,Law,Private Law,2,Male,19,13.1
+S0496,Economics,Management,1,Male,18,15.0
+S0497,Economics,Accounting,1,Male,19,12.5
+S0498,Medicine,Pharmacy,2,Male,20,14.4
+S0499,Law,Public Law,1,Female,19,14.7
+S0500,Sciences,Physics,2,Male,19,14.9
+S0501,Sciences,Biology,1,Female,18,13.0
+S0502,Medicine,Dentistry,2,Female,19,11.9
+S0503,Engineering,Electrical,2,Female,20,14.8
+S0504,Medicine,Pharmacy,2,Male,20,18.7
+S0505,Economics,Management,1,Female,19,15.9
+S0506,Medicine,Pharmacy,4,Female,21,16.5
+S0507,Engineering,Civil,1,Female,18,9.5
+S0508,Law,Private Law,2,Female,19,12.9
+S0509,Economics,Management,1,Female,18,18.0
+S0510,Engineering,Mechanical,3,Female,21,8.0
+S0511,Medicine,Dentistry,2,Female,20,12.0
+S0512,Economics,Management,1,Male,18,14.7
+S0513,Sciences,Biology,1,Male,18,12.2
+S0514,Sciences,Biology,3,Female,19,12.4
+S0515,Sciences,Biology,1,Male,18,12.7
+S0516,Engineering,Civil,1,Male,19,10.1
+S0517,Medicine,General Medicine,4,Male,22,14.9
+S0518,Law,Private Law,2,Male,18,13.7
+S0519,Engineering,Electrical,2,Female,19,17.7
+S0520,Medicine,Pharmacy,2,Female,18,15.4
+S0521,Engineering,Mechanical,2,Male,19,13.7
+S0522,Economics,Accounting,2,Male,20,11.0
+S0523,Law,Public Law,1,Female,18,15.2
+S0524,Sciences,Chemistry,1,Female,18,12.3
+S0525,Economics,Management,3,Male,20,15.0
+S0526,Economics,Accounting,1,Female,18,11.3
+S0527,Sciences,Chemistry,2,Female,19,13.0
+S0528,Economics,Finance,4,Female,21,15.2
+S0529,Sciences,Physics,2,Female,19,14.7
+S0530,Sciences,Chemistry,2,Female,20,10.7
+S0531,Medicine,Dentistry,3,Female,20,11.3
+S0532,Sciences,Physics,1,Male,18,17.1
+S0533,Law,Private Law,1,Male,18,10.8
+S0534,Economics,Accounting,3,Female,20,12.9
+S0535,Sciences,Physics,1,Female,19,17.0
+S0536,Economics,Accounting,1,Male,19,13.4
+S0537,Law,Public Law,2,Male,20,15.5
+S0538,Medicine,General Medicine,1,Female,18,14.4
+S0539,Law,Private Law,3,Female,20,8.0
+S0540,Engineering,Civil,4,Male,21,10.5
+S0541,Medicine,General Medicine,3,Male,20,14.1
+S0542,Medicine,Dentistry,3,Female,21,10.2
+S0543,Sciences,Chemistry,1,Female,19,11.6
+S0544,Medicine,Pharmacy,2,Male,19,15.4
+S0545,Engineering,Mechanical,2,Male,18,13.5
+S0546,Law,Public Law,3,Female,20,16.7
+S0547,Medicine,Dentistry,4,Female,21,13.3
+S0548,Sciences,Mathematics,4,Female,22,17.3
+S0549,Economics,Accounting,4,Female,22,13.9
+S0550,Medicine,Dentistry,3,Male,20,13.9
+S0551,Law,Private Law,1,Female,18,12.4
+S0552,Sciences,Mathematics,3,Male,21,16.1
+S0553,Medicine,Dentistry,1,Male,19,12.5
+S0554,Medicine,Dentistry,3,Female,20,8.7
+S0555,Law,Public Law,2,Male,19,17.4
+S0556,Medicine,General Medicine,1,Female,19,16.7
+S0557,Law,Private Law,3,Female,19,12.4
+S0558,Engineering,Civil,1,Female,19,13.7
+S0559,Law,Public Law,3,Male,20,14.9
+S0560,Economics,Accounting,3,Female,21,11.9
+S0561,Engineering,Civil,4,Female,21,11.5
+S0562,Medicine,General Medicine,2,Male,19,17.3
+S0563,Engineering,Software,1,Female,18,16.0
+S0564,Medicine,Dentistry,2,Male,20,9.8
+S0565,Sciences,Biology,3,Male,19,12.9
+S0566,Economics,Management,3,Male,19,14.0
+S0567,Engineering,Mechanical,3,Male,20,12.7
+S0568,Law,Private Law,4,Male,21,13.2
+S0569,Law,Public Law,3,Female,19,15.1
+S0570,Law,Public Law,2,Female,18,17.7
+S0571,Sciences,Mathematics,1,Male,19,17.5
+S0572,Sciences,Physics,2,Male,20,17.0
+S0573,Economics,Finance,3,Female,19,16.4
+S0574,Economics,Accounting,3,Female,22,13.5
+S0575,Law,Private Law,1,Female,19,11.2
+S0576,Medicine,Pharmacy,4,Male,21,18.3
+S0577,Engineering,Software,4,Male,20,15.2
+S0578,Engineering,Electrical,4,Female,20,15.3
+S0579,Medicine,Pharmacy,3,Male,20,14.2
+S0580,Sciences,Biology,2,Female,19,10.2
+S0581,Law,Public Law,2,Female,19,15.5
+S0582,Sciences,Chemistry,1,Female,18,13.5
+S0583,Sciences,Physics,2,Male,18,16.2
+S0584,Economics,Management,4,Female,20,19.2
+S0585,Engineering,Software,1,Male,18,16.7
+S0586,Medicine,Dentistry,1,Male,18,10.9
+S0587,Engineering,Electrical,1,Female,18,14.6
+S0588,Economics,Accounting,2,Female,19,10.7
+S0589,Medicine,Dentistry,1,Female,18,12.5
+S0590,Sciences,Mathematics,2,Male,19,15.0
+S0591,Law,Private Law,1,Male,18,10.7
+S0592,Economics,Management,3,Female,19,16.8
+S0593,Medicine,Dentistry,1,Female,18,11.9
+S0594,Economics,Accounting,2,Male,18,11.8
+S0595,Economics,Management,4,Female,21,18.3
+S0596,Sciences,Chemistry,1,Male,19,12.5
+S0597,Economics,Finance,3,Male,19,14.8
+S0598,Economics,Accounting,3,Female,19,9.1
+S0599,Engineering,Electrical,3,Male,20,14.5
+S0600,Engineering,Civil,2,Male,19,12.4
+S0601,Law,Public Law,1,Female,18,15.4
+S0602,Economics,Accounting,2,Female,19,11.3
+S0603,Law,Private Law,2,Female,19,13.6
+S0604,Sciences,Chemistry,1,Male,18,13.1
+S0605,Medicine,Dentistry,2,Female,19,9.4
+S0606,Engineering,Electrical,1,Female,18,17.4
+S0607,Engineering,Mechanical,1,Female,18,13.5
+S0608,Engineering,Software,3,Male,21,14.4
+S0609,Sciences,Biology,1,Female,18,11.3
+S0610,Sciences,Biology,3,Male,20,9.7
+S0611,Economics,Finance,1,Female,18,14.1
+S0612,Medicine,Dentistry,3,Male,19,13.7
+S0613,Engineering,Civil,3,Male,20,10.1
+S0614,Law,Private Law,1,Male,18,13.0
+S0615,Sciences,Biology,2,Male,20,10.9
+S0616,Engineering,Mechanical,2,Female,20,11.3
+S0617,Law,Public Law,2,Female,20,19.8
+S0618,Sciences,Biology,4,Female,20,12.3
+S0619,Sciences,Mathematics,1,Female,18,15.7
+S0620,Sciences,Chemistry,2,Male,20,10.9
+S0621,Sciences,Mathematics,1,Female,18,17.1
+S0622,Engineering,Software,1,Female,19,14.9
+S0623,Engineering,Electrical,1,Female,19,14.0
+S0624,Engineering,Civil,3,Female,21,12.4
+S0625,Law,Public Law,2,Female,19,14.3
+S0626,Engineering,Civil,3,Female,19,11.1
+S0627,Engineering,Mechanical,1,Female,18,12.7
+S0628,Economics,Finance,3,Female,19,19.6
+S0629,Law,Public Law,3,Male,22,16.0
+S0630,Medicine,Pharmacy,3,Male,20,14.9
+S0631,Sciences,Mathematics,4,Male,21,17.6
+S0632,Economics,Management,3,Female,21,15.7
+S0633,Medicine,Dentistry,3,Female,21,12.2
+S0634,Law,Private Law,2,Male,20,12.0
+S0635,Law,Public Law,3,Male,19,17.0
+S0636,Medicine,General Medicine,2,Female,18,15.2
+S0637,Medicine,Dentistry,2,Female,19,12.7
+S0638,Sciences,Physics,3,Female,20,18.6
+S0639,Sciences,Biology,4,Female,22,11.7
+S0640,Sciences,Physics,3,Female,21,17.1
+S0641,Sciences,Biology,2,Male,19,11.6
+S0642,Sciences,Mathematics,2,Male,19,14.6
+S0643,Engineering,Software,3,Male,19,14.2
+S0644,Law,Public Law,3,Male,19,16.6
+S0645,Law,Private Law,2,Female,19,11.9
+S0646,Sciences,Physics,2,Female,18,14.4
+S0647,Engineering,Electrical,1,Female,18,17.0
+S0648,Engineering,Software,1,Male,18,16.1
+S0649,Medicine,Dentistry,1,Female,18,11.9
+S0650,Law,Public Law,3,Female,18,17.9
+S0651,Law,Private Law,2,Male,19,13.6
+S0652,Medicine,General Medicine,1,Female,18,17.8
+S0653,Economics,Finance,2,Male,20,17.1
+S0654,Engineering,Software,3,Male,20,14.7
+S0655,Engineering,Electrical,1,Male,18,16.4
+S0656,Economics,Management,2,Male,21,18.1
+S0657,Economics,Accounting,1,Male,18,12.7
+S0658,Economics,Management,3,Male,21,17.9
+S0659,Law,Private Law,1,Male,19,12.9
+S0660,Sciences,Mathematics,1,Male,19,18.2
+S0661,Medicine,Dentistry,1,Male,18,11.7
+S0662,Economics,Finance,2,Female,20,18.0
+S0663,Law,Public Law,3,Female,20,17.2
+S0664,Law,Private Law,4,Female,20,13.3
+S0665,Medicine,General Medicine,4,Male,21,14.2
+S0666,Medicine,Dentistry,4,Male,20,11.9
+S0667,Sciences,Chemistry,4,Male,21,11.0
+S0668,Economics,Accounting,2,Male,19,13.8
+S0669,Economics,Finance,2,Female,20,14.6
+S0670,Engineering,Civil,1,Male,18,13.3
+S0671,Sciences,Physics,3,Female,20,14.4
+S0672,Engineering,Civil,3,Male,19,11.3
+S0673,Law,Public Law,3,Male,19,17.4
+S0674,Engineering,Mechanical,2,Female,18,10.9
+S0675,Sciences,Physics,3,Female,20,14.3
+S0676,Sciences,Physics,4,Male,21,14.1
+S0677,Economics,Finance,3,Male,20,14.2
+S0678,Engineering,Mechanical,1,Male,19,12.6
+S0679,Law,Public Law,2,Female,18,17.9
+S0680,Sciences,Chemistry,4,Female,21,13.3
+S0681,Law,Private Law,3,Female,19,12.1
+S0682,Medicine,Pharmacy,2,Male,19,16.9
+S0683,Engineering,Civil,2,Male,19,10.5
+S0684,Economics,Accounting,3,Female,21,12.9
+S0685,Law,Public Law,1,Female,19,17.5
+S0686,Medicine,Dentistry,3,Female,20,12.9
+S0687,Sciences,Biology,1,Male,18,13.3
+S0688,Law,Private Law,1,Female,18,13.8
+S0689,Sciences,Biology,3,Female,21,10.7
+S0690,Medicine,Dentistry,3,Male,21,13.3
+S0691,Medicine,Dentistry,3,Female,20,12.1
+S0692,Sciences,Biology,3,Male,21,13.9
+S0693,Economics,Accounting,1,Male,18,11.2
+S0694,Economics,Accounting,3,Male,19,9.3
+S0695,Law,Public Law,1,Female,19,16.6
+S0696,Economics,Finance,1,Male,19,15.7
+S0697,Economics,Management,1,Male,18,14.4
+S0698,Economics,Accounting,4,Female,21,13.7
+S0699,Medicine,Dentistry,1,Female,18,11.0
+S0700,Law,Private Law,1,Female,18,11.6
+S0701,Sciences,Physics,1,Female,18,15.3
+S0702,Economics,Accounting,4,Male,21,11.8
+S0703,Engineering,Software,3,Male,19,18.6
+S0704,Economics,Accounting,2,Male,19,13.6
+S0705,Medicine,Pharmacy,1,Male,18,17.2
+S0706,Sciences,Chemistry,2,Female,19,13.5
+S0707,Sciences,Biology,1,Male,19,10.6
+S0708,Law,Public Law,2,Male,18,14.3
+S0709,Sciences,Biology,1,Female,18,11.0
+S0710,Engineering,Software,1,Female,18,18.1
+S0711,Economics,Accounting,2,Female,20,8.8
+S0712,Law,Private Law,3,Female,20,11.2
+S0713,Medicine,Dentistry,3,Female,19,10.5
+S0714,Medicine,Dentistry,3,Female,21,13.5
+S0715,Engineering,Mechanical,4,Female,21,13.5
+S0716,Engineering,Electrical,2,Male,18,14.2
+S0717,Law,Private Law,2,Male,19,12.7
+S0718,Engineering,Electrical,2,Male,20,15.8
+S0719,Engineering,Mechanical,4,Male,20,12.3
+S0720,Law,Private Law,2,Female,18,11.0
+S0721,Engineering,Electrical,2,Male,18,16.9
+S0722,Engineering,Mechanical,3,Female,21,12.0
+S0723,Engineering,Mechanical,1,Female,18,11.1
+S0724,Engineering,Software,4,Male,20,15.0
+S0725,Economics,Finance,1,Female,18,15.5
+S0726,Engineering,Mechanical,1,Female,19,13.2
+S0727,Engineering,Mechanical,1,Male,19,13.6
+S0728,Medicine,Dentistry,2,Male,19,13.9
+S0729,Medicine,Pharmacy,2,Male,19,15.9
+S0730,Sciences,Biology,3,Male,20,12.2
+S0731,Medicine,General Medicine,3,Female,19,16.1
+S0732,Engineering,Mechanical,1,Male,18,13.6
+S0733,Economics,Finance,1,Male,18,16.2
+S0734,Sciences,Biology,2,Female,19,11.3
+S0735,Sciences,Physics,2,Female,19,18.3
+S0736,Medicine,General Medicine,2,Male,18,17.9
+S0737,Medicine,General Medicine,3,Male,19,19.0
+S0738,Economics,Management,4,Male,21,14.8
+S0739,Sciences,Physics,4,Female,21,14.3
+S0740,Medicine,Dentistry,3,Male,19,12.9
+S0741,Economics,Finance,2,Male,19,17.9
+S0742,Medicine,General Medicine,2,Female,19,16.8
+S0743,Medicine,Dentistry,3,Female,21,13.0
+S0744,Law,Public Law,2,Male,19,17.5
+S0745,Law,Public Law,2,Male,19,14.2
+S0746,Sciences,Biology,1,Male,18,13.4
+S0747,Engineering,Software,2,Male,19,16.3
+S0748,Engineering,Mechanical,1,Male,18,12.6
+S0749,Economics,Finance,1,Male,18,16.8
+S0750,Engineering,Software,1,Male,18,17.0
+S0751,Medicine,Dentistry,2,Male,19,10.3
+S0752,Law,Public Law,2,Female,18,17.5
+S0753,Law,Private Law,2,Female,19,11.1
+S0754,Economics,Finance,4,Male,20,15.1
+S0755,Medicine,General Medicine,2,Female,20,16.3
+S0756,Sciences,Biology,1,Female,20,13.6
+S0757,Engineering,Civil,4,Male,20,13.2
+S0758,Medicine,Pharmacy,1,Male,20,16.3
+S0759,Sciences,Chemistry,4,Female,21,9.2
+S0760,Medicine,Pharmacy,4,Female,20,14.2
+S0761,Economics,Accounting,3,Male,19,10.6
+S0762,Engineering,Civil,3,Female,21,11.0
+S0763,Law,Private Law,3,Male,20,10.5
+S0764,Sciences,Mathematics,1,Female,18,18.4
+S0765,Engineering,Software,2,Female,19,15.5
+S0766,Medicine,General Medicine,2,Male,19,16.2
+S0767,Law,Private Law,3,Male,19,13.8
+S0768,Medicine,General Medicine,1,Female,18,18.7
+S0769,Medicine,Pharmacy,1,Male,18,17.4
+S0770,Engineering,Mechanical,2,Female,20,13.4
+S0771,Law,Public Law,2,Male,20,17.7
+S0772,Engineering,Mechanical,3,Male,18,12.8
+S0773,Law,Public Law,1,Male,19,14.2
+S0774,Economics,Accounting,2,Male,19,10.7
+S0775,Sciences,Physics,3,Male,21,14.6
+S0776,Engineering,Electrical,2,Female,19,16.8
+S0777,Sciences,Chemistry,1,Female,19,11.0
+S0778,Sciences,Biology,2,Male,19,11.5
+S0779,Law,Public Law,2,Male,19,14.1
+S0780,Medicine,Dentistry,1,Male,18,11.0
+S0781,Law,Private Law,3,Male,22,13.0
+S0782,Sciences,Chemistry,1,Female,19,8.6
+S0783,Sciences,Mathematics,4,Female,20,15.1
+S0784,Engineering,Electrical,3,Male,20,14.7
+S0785,Economics,Finance,2,Male,19,14.3
+S0786,Medicine,Pharmacy,2,Female,18,14.0
+S0787,Engineering,Software,3,Female,20,17.9
+S0788,Law,Public Law,4,Female,21,18.2
+S0789,Engineering,Software,1,Female,19,15.8
+S0790,Economics,Accounting,1,Female,18,12.5
+S0791,Economics,Management,1,Female,19,14.4
+S0792,Engineering,Mechanical,1,Male,18,10.5
+S0793,Economics,Management,4,Male,22,17.6
+S0794,Law,Public Law,2,Male,18,17.0
+S0795,Economics,Management,3,Female,20,16.5
+S0796,Medicine,Dentistry,4,Male,21,12.3
+S0797,Sciences,Physics,2,Male,18,18.0
+S0798,Engineering,Software,3,Female,20,14.6
+S0799,Economics,Management,3,Female,20,14.9
+S0800,Sciences,Physics,1,Male,18,14.8
+S0801,Economics,Accounting,2,Female,19,12.7
+S0802,Engineering,Software,3,Female,19,15.1
+S0803,Sciences,Biology,1,Male,18,11.0
+S0804,Law,Public Law,1,Male,18,15.5
+S0805,Economics,Management,3,Male,20,14.9
+S0806,Economics,Accounting,2,Male,18,13.0
+S0807,Medicine,Dentistry,2,Female,19,11.4
+S0808,Medicine,Pharmacy,4,Male,22,14.7
+S0809,Economics,Management,3,Male,19,15.0
+S0810,Medicine,Dentistry,3,Female,19,11.8
+S0811,Engineering,Civil,4,Male,21,12.5
+S0812,Medicine,Dentistry,2,Female,18,12.5
+S0813,Economics,Accounting,2,Male,19,11.3
+S0814,Law,Public Law,4,Male,21,18.7
+S0815,Sciences,Physics,4,Female,22,16.1
+S0816,Engineering,Electrical,1,Female,19,17.0
+S0817,Law,Public Law,1,Female,18,17.2
+S0818,Law,Private Law,3,Male,19,9.5
+S0819,Law,Private Law,3,Female,22,13.1
+S0820,Sciences,Chemistry,2,Female,20,9.4
+S0821,Sciences,Chemistry,3,Female,19,13.3
+S0822,Sciences,Biology,4,Male,21,11.7
+S0823,Law,Private Law,1,Female,18,11.3
+S0824,Law,Private Law,3,Female,21,8.6
+S0825,Sciences,Biology,1,Male,18,12.7
+S0826,Sciences,Biology,2,Female,19,11.0
+S0827,Economics,Finance,4,Male,22,16.0
+S0828,Engineering,Civil,4,Male,21,11.5
+S0829,Economics,Accounting,3,Male,20,13.2
+S0830,Medicine,Pharmacy,1,Male,19,15.3
+S0831,Sciences,Biology,4,Female,20,11.9
+S0832,Engineering,Mechanical,2,Female,18,9.5
+S0833,Law,Public Law,4,Male,21,16.1
+S0834,Economics,Accounting,2,Male,20,11.5
+S0835,Sciences,Physics,3,Female,20,14.5
+S0836,Law,Private Law,1,Male,19,10.1
+S0837,Medicine,General Medicine,2,Female,18,15.8
+S0838,Medicine,Pharmacy,1,Male,18,15.6
+S0839,Medicine,Dentistry,2,Male,19,11.8
+S0840,Medicine,Dentistry,2,Female,20,13.3
+S0841,Engineering,Software,2,Female,18,16.0
+S0842,Medicine,General Medicine,1,Female,18,14.1
+S0843,Engineering,Mechanical,4,Female,21,8.0
+S0844,Law,Private Law,2,Male,19,10.3
+S0845,Medicine,Pharmacy,3,Female,21,16.4
+S0846,Law,Private Law,2,Male,18,11.4
+S0847,Sciences,Biology,2,Male,20,11.6
+S0848,Law,Public Law,1,Male,18,14.9
+S0849,Law,Private Law,2,Male,20,13.5
+S0850,Engineering,Electrical,3,Male,19,14.1
+S0851,Engineering,Software,1,Male,18,15.8
+S0852,Sciences,Physics,1,Female,18,15.7
+S0853,Sciences,Mathematics,2,Female,19,16.9
+S0854,Sciences,Biology,1,Female,18,13.0
+S0855,Engineering,Software,4,Male,20,15.0
+S0856,Sciences,Biology,3,Female,21,13.3
+S0857,Medicine,General Medicine,1,Female,18,16.8
+S0858,Economics,Accounting,3,Female,21,13.5
+S0859,Engineering,Mechanical,3,Male,21,13.5
+S0860,Engineering,Electrical,4,Female,19,17.2
+S0861,Sciences,Biology,4,Male,21,10.9
+S0862,Engineering,Civil,1,Male,18,11.1
+S0863,Economics,Management,2,Female,19,15.3
+S0864,Medicine,Dentistry,1,Female,18,8.0
+S0865,Economics,Accounting,1,Male,18,13.1
+S0866,Medicine,Dentistry,2,Female,20,8.7
+S0867,Economics,Accounting,4,Female,21,13.5
+S0868,Economics,Accounting,1,Female,19,12.8
+S0869,Economics,Management,3,Female,22,16.9
+S0870,Economics,Accounting,1,Male,18,13.3
+S0871,Economics,Accounting,1,Female,18,11.5
+S0872,Medicine,Dentistry,3,Female,20,10.4
+S0873,Engineering,Software,3,Male,21,16.0
+S0874,Sciences,Biology,1,Male,18,13.5
+S0875,Economics,Management,1,Female,18,14.9
+S0876,Economics,Finance,4,Male,22,17.2
+S0877,Economics,Accounting,4,Female,21,11.1
+S0878,Economics,Management,4,Female,20,18.4
+S0879,Engineering,Mechanical,2,Female,20,13.1
+S0880,Engineering,Electrical,1,Female,19,16.8
+S0881,Engineering,Civil,2,Male,18,12.6
+S0882,Law,Private Law,1,Female,18,13.0
+S0883,Economics,Accounting,1,Male,18,12.6
+S0884,Engineering,Mechanical,1,Female,18,13.8
+S0885,Law,Private Law,2,Male,19,12.2
+S0886,Sciences,Chemistry,2,Female,19,13.6
+S0887,Sciences,Chemistry,2,Male,19,13.6
+S0888,Economics,Management,1,Female,19,14.4
+S0889,Sciences,Mathematics,2,Female,20,17.2
+S0890,Medicine,Dentistry,2,Female,19,13.0
+S0891,Engineering,Mechanical,4,Female,22,8.8
+S0892,Economics,Accounting,4,Female,21,10.6
+S0893,Economics,Accounting,1,Female,19,13.2
+S0894,Law,Private Law,1,Female,18,13.5
+S0895,Economics,Accounting,4,Male,21,13.8
+S0896,Medicine,Dentistry,2,Male,20,12.0
+S0897,Medicine,Dentistry,2,Female,19,8.6
+S0898,Engineering,Software,1,Male,18,14.2
+S0899,Engineering,Civil,1,Male,18,12.1
+S0900,Economics,Finance,4,Male,20,16.8
+S0901,Sciences,Physics,1,Female,19,16.0
+S0902,Sciences,Physics,4,Male,22,19.5
+S0903,Law,Public Law,1,Male,18,15.8
+S0904,Engineering,Civil,1,Male,18,13.0
+S0905,Economics,Accounting,3,Male,20,11.6
+S0906,Law,Private Law,3,Male,20,11.9
+S0907,Law,Private Law,2,Female,19,11.2
+S0908,Law,Private Law,1,Female,18,13.7
+S0909,Sciences,Biology,2,Male,18,12.9
+S0910,Economics,Management,4,Male,21,14.0
+S0911,Economics,Finance,2,Male,19,17.5
+S0912,Law,Public Law,3,Female,20,17.9
+S0913,Law,Private Law,3,Male,21,9.8
+S0914,Sciences,Chemistry,1,Male,18,12.4
+S0915,Engineering,Civil,2,Female,18,12.1
+S0916,Law,Public Law,3,Female,20,14.2
+S0917,Medicine,General Medicine,1,Male,18,19.0
+S0918,Sciences,Physics,4,Male,20,16.8
+S0919,Engineering,Mechanical,3,Male,20,10.9
+S0920,Economics,Accounting,2,Female,19,8.9
+S0921,Medicine,Dentistry,2,Female,19,11.6
+S0922,Law,Public Law,2,Female,19,15.5
+S0923,Medicine,Pharmacy,3,Male,20,14.8
+S0924,Economics,Finance,4,Male,22,15.5
+S0925,Engineering,Civil,2,Female,20,12.4
+S0926,Economics,Accounting,2,Male,19,12.9
+S0927,Engineering,Software,3,Female,20,16.3
+S0928,Law,Private Law,4,Male,22,13.2
+S0929,Sciences,Biology,4,Female,20,11.2
+S0930,Medicine,Pharmacy,1,Male,18,17.2
+S0931,Engineering,Mechanical,3,Female,20,13.3
+S0932,Engineering,Mechanical,3,Female,19,11.8
+S0933,Law,Public Law,3,Female,20,15.6
+S0934,Law,Public Law,4,Female,21,14.1
+S0935,Law,Public Law,4,Female,21,16.1
+S0936,Economics,Accounting,2,Male,18,10.5
+S0937,Engineering,Mechanical,3,Female,19,10.5
+S0938,Medicine,General Medicine,3,Female,20,15.3
+S0939,Economics,Management,2,Male,20,14.7
+S0940,Law,Private Law,2,Male,19,12.8
+S0941,Economics,Management,1,Male,18,15.7
+S0942,Law,Public Law,1,Female,18,17.1
+S0943,Medicine,Dentistry,1,Female,18,12.9
+S0944,Sciences,Mathematics,1,Male,18,17.4
+S0945,Economics,Accounting,3,Female,20,11.8
+S0946,Law,Public Law,1,Male,18,16.2
+S0947,Economics,Management,4,Male,21,14.1
+S0948,Sciences,Physics,2,Male,20,14.5
+S0949,Medicine,General Medicine,3,Female,21,15.0
+S0950,Engineering,Electrical,3,Male,20,15.7
+S0951,Medicine,General Medicine,1,Male,18,17.8
+S0952,Engineering,Mechanical,1,Female,19,13.2
+S0953,Engineering,Civil,1,Male,19,12.0
+S0954,Law,Private Law,1,Female,18,12.5
+S0955,Engineering,Software,3,Female,20,16.2
+S0956,Medicine,Dentistry,3,Male,21,13.0
+S0957,Law,Private Law,2,Male,18,11.7
+S0958,Engineering,Mechanical,4,Female,20,10.1
+S0959,Sciences,Physics,1,Female,18,15.4
+S0960,Medicine,Dentistry,1,Female,19,13.9
+S0961,Engineering,Electrical,1,Male,18,14.2
+S0962,Engineering,Software,1,Female,18,15.2
+S0963,Engineering,Software,2,Female,19,15.4
+S0964,Medicine,Dentistry,1,Female,18,8.0
+S0965,Economics,Management,3,Male,20,15.3
+S0966,Medicine,General Medicine,4,Male,21,15.1
+S0967,Sciences,Chemistry,2,Female,18,12.5
+S0968,Law,Private Law,3,Female,21,13.3
+S0969,Sciences,Chemistry,2,Female,19,12.2
+S0970,Economics,Management,2,Female,18,14.6
+S0971,Engineering,Software,1,Male,18,17.1
+S0972,Medicine,General Medicine,4,Male,21,15.5
+S0973,Medicine,Dentistry,2,Male,18,12.6
+S0974,Sciences,Mathematics,3,Female,20,16.4
+S0975,Law,Private Law,3,Male,21,13.4
+S0976,Engineering,Mechanical,1,Female,18,11.9
+S0977,Economics,Accounting,1,Male,19,11.4
+S0978,Medicine,Dentistry,1,Female,18,12.7
+S0979,Economics,Accounting,3,Male,21,11.1
+S0980,Medicine,Dentistry,1,Female,19,11.0
+S0981,Engineering,Mechanical,4,Female,20,12.2
+S0982,Medicine,Dentistry,3,Male,20,11.8
+S0983,Engineering,Software,3,Female,20,16.3
+S0984,Sciences,Biology,1,Male,18,12.8
+S0985,Medicine,Dentistry,1,Female,18,13.1
+S0986,Economics,Accounting,2,Female,19,9.5
+S0987,Medicine,Dentistry,3,Female,20,12.1
+S0988,Engineering,Software,3,Female,19,14.6
+S0989,Economics,Accounting,3,Female,21,12.8
+S0990,Engineering,Civil,3,Female,20,11.9
+S0991,Medicine,Dentistry,2,Male,19,12.0
+S0992,Medicine,Dentistry,1,Female,18,11.4
+S0993,Sciences,Biology,4,Male,20,11.1
+S0994,Sciences,Biology,4,Male,22,9.3
+S0995,Economics,Accounting,4,Female,21,11.9
+S0996,Medicine,Pharmacy,1,Female,18,14.8
+S0997,Law,Public Law,1,Male,18,15.2
+S0998,Medicine,Pharmacy,2,Male,20,15.9
+S0999,Engineering,Software,3,Female,20,14.3
+S1000,Economics,Accounting,2,Male,19,13.5
